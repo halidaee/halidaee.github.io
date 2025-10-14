@@ -40,7 +40,7 @@ necessarily the one of interest?
 
 How does optimal design change if we have time series on confounders and care about CATE? Weighting factors?
 
-How does focus on CATE impact observation dropping under carryover effects? Dropping observations in certain cells might be much costlier!
+How does CATE impact observation dropping under carryover effects? Dropping in certain cells might be much costlier!
 
 ## Thanks!
 
