@@ -1002,36 +1002,74 @@ Hossein Alidaee
 </section>
 <section id="this-paper" class="slide level2">
 <h2>This Paper</h2>
+<div class="fragment">
 <ol type="1">
 <li>Take time series nature of switchback experiments seriously.</li>
+</ol>
+</div>
+<div class="fragment">
+<ol start="2" type="1">
 <li>Stratified randomization, but for time.</li>
+</ol>
+</div>
+<div class="fragment">
+<ol start="3" type="1">
 <li>Use historical time series data to determine seasonality cycle.</li>
+</ol>
+</div>
+<div class="fragment">
+<ol start="4" type="1">
 <li>Single parameter <span class="math inline">\(\rho\)</span> captures trade-off between seasonality and serial autocorrelation.</li>
+</ol>
+</div>
+<div class="fragment">
+<ol start="5" type="1">
 <li>Allows researchers to maintain design-based approach.</li>
 </ol>
+</div>
 </section>
 <section id="key-contributions" class="slide level2">
 <h2>Key Contributions</h2>
+<div class="fragment">
 <ul>
 <li><strong>Contribution 1:</strong> Data-informed approach to switchback design.</li>
+</ul>
+</div>
+<div class="fragment">
+<ul>
 <li><strong>Contribution 2:</strong> A new CLT to enable inference (and power calculations) in this setting.</li>
+</ul>
+</div>
+<div class="fragment">
+<ul>
 <li><strong>Contribution 3:</strong> A refined algorithm with temporal coupling to more evenly distribute assignments across days, akin to matched-pair experiments (e.g. Bai, 2019)</li>
 </ul>
+</div>
 </section>
 <section id="related-minor-comments" class="slide level2">
 <h2>Related Minor Comments</h2>
+<div class="fragment">
 <ol type="1">
 <li>Lots of seasonality is outside scope of data (i.e. Chicago Marathon). How to account for this in design? Unclear impact on <span class="math inline">\(\rho\)</span>.</li>
+</ol>
+</div>
+<div class="fragment">
+<ol start="2" type="1">
 <li>Why not take the time series data more seriously and incorporate it into the estimator?</li>
 </ol>
+</div>
 </section>
 <section id="major-question" class="slide level2">
 <h2>Major Question</h2>
 <p>Seasonality potentially driven by confounders.</p>
+<div class="fragment">
 <p>Is the average global treatment effect</p>
 <p><span class="math display">\[\tau(\mathbf{Y}) = \frac{1}{T} \sum_{t = 1}^T \left[Y_t(\mathbb{1}) - Y_t(\mathbb{0})\right]\]</span> necessarily the one of interest?</p>
+</div>
+<div class="fragment">
 <p>How does optimal design change if we have time series on confounders and care about CATE? Weighting factors?</p>
 <p>How does CATE impact observation dropping under carryover effects? Dropping in certain cells might be much costlier!</p>
+</div>
 </section>
 <section id="thanks" class="slide level2">
 <h2>Thanks!</h2>

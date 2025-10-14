@@ -4,28 +4,28 @@
     "href": "presentation.html#this-paper",
     "title": "Enhancing Efficiency and Robustness for Switchback Experiments",
     "section": "This Paper",
-    "text": "This Paper\n\nTake time series nature of switchback experiments seriously.\nStratified randomization, but for time.\nUse historical time series data to determine seasonality cycle.\nSingle parameter \\(\\rho\\) captures trade-off between seasonality and serial autocorrelation.\nAllows researchers to maintain design-based approach."
+    "text": "This Paper\n\n\nTake time series nature of switchback experiments seriously.\n\n\n\n\nStratified randomization, but for time.\n\n\n\n\nUse historical time series data to determine seasonality cycle.\n\n\n\n\nSingle parameter \\(\\rho\\) captures trade-off between seasonality and serial autocorrelation.\n\n\n\n\nAllows researchers to maintain design-based approach."
   },
   {
     "objectID": "presentation.html#key-contributions",
     "href": "presentation.html#key-contributions",
     "title": "Enhancing Efficiency and Robustness for Switchback Experiments",
     "section": "Key Contributions",
-    "text": "Key Contributions\n\nContribution 1: Data-informed approach to switchback design.\nContribution 2: A new CLT to enable inference (and power calculations) in this setting.\nContribution 3: A refined algorithm with temporal coupling to more evenly distribute assignments across days, akin to matched-pair experiments (e.g. Bai, 2019)"
+    "text": "Key Contributions\n\n\nContribution 1: Data-informed approach to switchback design.\n\n\n\n\nContribution 2: A new CLT to enable inference (and power calculations) in this setting.\n\n\n\n\nContribution 3: A refined algorithm with temporal coupling to more evenly distribute assignments across days, akin to matched-pair experiments (e.g. Bai, 2019)"
   },
   {
     "objectID": "presentation.html#related-minor-comments",
     "href": "presentation.html#related-minor-comments",
     "title": "Enhancing Efficiency and Robustness for Switchback Experiments",
     "section": "Related Minor Comments",
-    "text": "Related Minor Comments\n\nLots of seasonality is outside scope of data (i.e. Chicago Marathon). How to account for this in design? Unclear impact on \\(\\rho\\).\nWhy not take the time series data more seriously and incorporate it into the estimator?"
+    "text": "Related Minor Comments\n\n\nLots of seasonality is outside scope of data (i.e. Chicago Marathon). How to account for this in design? Unclear impact on \\(\\rho\\).\n\n\n\n\nWhy not take the time series data more seriously and incorporate it into the estimator?"
   },
   {
     "objectID": "presentation.html#major-question",
     "href": "presentation.html#major-question",
     "title": "Enhancing Efficiency and Robustness for Switchback Experiments",
     "section": "Major Question",
-    "text": "Major Question\nSeasonality potentially driven by confounders.\nIs the average global treatment effect\n\\[\\tau(\\mathbf{Y}) = \\frac{1}{T} \\sum_{t = 1}^T \\left[Y_t(\\mathbb{1}) - Y_t(\\mathbb{0})\\right]\\] necessarily the one of interest?\nHow does optimal design change if we have time series on confounders and care about CATE? Weighting factors?\nHow does CATE impact observation dropping under carryover effects? Dropping in certain cells might be much costlier!"
+    "text": "Major Question\nSeasonality potentially driven by confounders.\n\nIs the average global treatment effect\n\\[\\tau(\\mathbf{Y}) = \\frac{1}{T} \\sum_{t = 1}^T \\left[Y_t(\\mathbb{1}) - Y_t(\\mathbb{0})\\right]\\] necessarily the one of interest?\n\n\nHow does optimal design change if we have time series on confounders and care about CATE? Weighting factors?\nHow does CATE impact observation dropping under carryover effects? Dropping in certain cells might be much costlier!"
   },
   {
     "objectID": "presentation.html#thanks",
