@@ -25,7 +25,7 @@
     "href": "presentation.html#major-question",
     "title": "Enhancing Efficiency and Robustness for Switchback Experiments",
     "section": "Major Question",
-    "text": "Major Question\nSeasonality potentially driven by confounders. 1 AM Uber riders very different than at 10 AM!\nIs the average global treatment effect\n\\[\\tau(\\mathbf{Y}) = \\frac{1}{T} \\sum_{t = 1}^T \\left[Y_t(\\mathbb{1}) - Y_t(\\mathbb{0})\\right]\\] necessarily the one of interest?\nHow does optimal design change if we have time series on confounders and care about CATE? Weighting factors?\nHow does focus on CATE impact observation dropping under carryover effects? Dropping observations in certain cells might be much costlier!"
+    "text": "Major Question\nSeasonality potentially driven by confounders.\nIs the average global treatment effect\n\\[\\tau(\\mathbf{Y}) = \\frac{1}{T} \\sum_{t = 1}^T \\left[Y_t(\\mathbb{1}) - Y_t(\\mathbb{0})\\right]\\] necessarily the one of interest?\nHow does optimal design change if we have time series on confounders and care about CATE? Weighting factors?\nHow does focus on CATE impact observation dropping under carryover effects? Dropping observations in certain cells might be much costlier!"
   },
   {
     "objectID": "presentation.html#thanks",

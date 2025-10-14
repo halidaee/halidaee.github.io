@@ -36,7 +36,6 @@ date: today
 ## Major Question
 
 Seasonality potentially driven by confounders. 
-1 AM Uber riders very different than at 10 AM! 
 
 Is the average global treatment effect 
 
