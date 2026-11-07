@@ -48,11 +48,11 @@ blog posts or coverage. The current entries were checked against official
 conference programs, the author's presentation records and correspondence,
 and the World Bank's Development Impact blog on November 6, 2026. Public
 source links are attached to the corresponding venues and blog labels in
-`index.html`; internal seminar records are not linked publicly.
+`index.html`. Presentation lists include external seminars and conferences;
+internal talks and workshops are omitted.
 
 The NYU Abu Dhabi visit was in December 2022. The hiring-platform paper was
-presented at HBS Digital Research Day on May 8, 2026, UW Economics on May 11,
-and Harvard Development Lunch on November 3. Earlier presentations may use
+presented at UW Economics on May 11, 2026. Earlier presentations may use
 different paper titles. Only completed presentations are listed in the
 expandable lists; an acceptance without attendance is not included.
 
