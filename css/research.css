@@ -97,7 +97,7 @@ h2 { margin-bottom: 1.5rem; }
   font-weight: 600;
 }
 .link-format { margin-left: 0.25rem; font-size: 0.75rem; font-weight: 400; }
-.paper-presentations, .paper-upcoming {
+.paper-presentations {
   margin: 0.8rem 0 0;
   font-size: 0.84rem;
   line-height: 1.8;
@@ -114,8 +114,6 @@ h2 { margin-bottom: 1.5rem; }
 }
 .paper-presentations ul { margin: 0.6rem 0 0; padding-left: 1.25rem; }
 .paper-presentations li + li { margin-top: 0.3rem; }
-.presentation-year { margin-left: 0.4rem; color: #626d71; white-space: nowrap; }
-.paper-upcoming strong { font-weight: 600; }
 section.resume-section .resume-item .resume-date { min-width: 7rem; }
 
 .skip-link {

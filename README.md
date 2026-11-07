@@ -51,16 +51,15 @@ source links are attached to the corresponding venues and blog labels in
 `index.html`. Presentation lists include external seminars and conferences;
 internal talks and workshops are omitted.
 
-The NYU Abu Dhabi visit was in December 2022. The hiring-platform paper was
-presented at UW Economics on May 11, 2026. Earlier presentations may use
-different paper titles. Only completed presentations are listed in the
-expandable lists; an acceptance without attendance is not included.
+All presentations use the same expandable list format: venue names without
+dates or presentation formats. Upcoming appearances are included in the same
+list, with "(upcoming)" immediately after the venue name. Remove that label
+after the presentation has taken place. Past acceptances without attendance
+are not included.
 
-Completed presentations and upcoming appearances are separate. CODE@MIT
-2026 is scheduled for November 13–14: the acquisition paper has a talk on
-November 13, and the hiring-platform paper has a poster on November 14
-under its earlier title, "Local Validity and Cross-Context Portability."
-Update the upcoming labels after the presentations have taken place.
+Earlier presentations may use different paper titles. The CODE@MIT program
+lists the hiring-platform paper under its earlier title, "Local Validity
+and Cross-Context Portability."
 
 The context paper's blog link is the author's December 2022 guest post.
 The ARD link is February 2020 coverage by Florence Kondylis and John Loeser.
