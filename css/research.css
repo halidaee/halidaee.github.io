@@ -1,0 +1,130 @@
+/* Research-page additions to the existing Start Bootstrap Resume template.
+   Keep these overrides separate so the original template remains reusable. */
+
+body {
+  color: #505b60;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.75;
+}
+
+a { text-underline-offset: 0.2em; }
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #10403b;
+  outline-offset: 5px;
+}
+
+#sideNav a:focus-visible, #sideNav button:focus-visible { outline-color: #fff; }
+#sideNav .navbar-nav .nav-link { color: rgba(255, 255, 255, 0.78); }
+#sideNav .navbar-nav .nav-link:hover, #sideNav .navbar-nav .nav-link.active { color: #fff; }
+
+section.resume-section {
+  min-height: auto;
+  padding-top: 3.5rem !important;
+  padding-bottom: 3.5rem !important;
+}
+
+.section-content { width: 100%; max-width: 54rem; }
+h1 { font-size: clamp(3.75rem, 6.7vw, 6rem); line-height: 1.05; }
+h2 { margin-bottom: 1.5rem; }
+.contact-line { margin-top: 0.5rem; margin-bottom: 1.5rem; }
+.affiliation { margin-bottom: 1.75rem; }
+.research-introduction { max-width: 49rem; }
+
+.research-lead {
+  color: #343a40;
+  font-size: 1.17rem;
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.research-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.research-link span { padding-left: 0.35rem; }
+
+.research-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  padding-bottom: 1.6rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid #dce4e1;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.research-index a, .paper-links a { text-decoration: underline; }
+.research-theme + .research-theme { margin-top: 3.5rem; }
+
+.research-theme h3 {
+  margin-bottom: 0.75rem;
+  color: #10403b;
+  font-size: 2.45rem;
+  line-height: 1.15;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.theme-introduction { max-width: 47rem; margin-bottom: 1.5rem; }
+.paper { padding: 1.4rem 0; border-top: 1px solid #e5eae8; }
+.paper:last-child { padding-bottom: 0; }
+
+.paper h4 {
+  margin-bottom: 0.4rem;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1.075rem;
+  line-height: 1.5;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.paper h4 a { color: #233e38; }
+.paper h4 a:hover { color: #824027; }
+.paper-meta { margin-bottom: 0.65rem; font-size: 0.84rem; line-height: 1.7; color: #626d71; }
+.paper-meta span { padding: 0 0.25rem; }
+.paper-description { max-width: 49rem; margin-bottom: 0; font-size: 0.97rem; }
+.paper-links { margin-top: 0.6rem; font-size: 0.84rem; font-weight: 600; }
+.link-format { margin-left: 0.25rem; font-size: 0.75rem; font-weight: 400; }
+section.resume-section .resume-item .resume-date { min-width: 7rem; }
+
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1100;
+  padding: 0.6rem 1rem;
+  background: #fff;
+  color: #10403b;
+  transform: translateY(-180%);
+}
+
+.skip-link:focus { transform: translateY(0); }
+[id] { scroll-margin-top: 1.5rem; }
+
+@media (max-width: 991.98px) {
+  body { padding-top: 56px; }
+  section.resume-section { padding: 2.5rem 1.5rem !important; }
+  [id] { scroll-margin-top: 5rem; }
+  #sideNav .navbar-collapse { max-height: calc(100vh - 56px); overflow-y: auto; }
+}
+
+@media (max-width: 575.98px) {
+  h1 { font-size: 3.75rem; }
+  h2 { font-size: 2.8rem; }
+  .research-lead { font-size: 1.08rem; }
+  .research-theme h3 { font-size: 2rem; }
+  .research-index { flex-direction: column; align-items: flex-start; }
+  .research-theme + .research-theme { margin-top: 2.5rem; }
+}
+
+@media print {
+  body { padding: 0; color: #222; }
+  #sideNav, .skip-link, .research-index, .research-link { display: none !important; }
+  section.resume-section { padding: 1rem 0 !important; }
+  .paper { break-inside: avoid; }
+}
