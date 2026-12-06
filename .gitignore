@@ -1,3 +1,40 @@
+# Only reviewed website files belong in this public repository.
+# Add an exact path below when publishing a new page or asset.
+*
+!/RSInote/
+!/css/
+!/img/
+!/js/
+!/research/
+!/vendor/
+!/vendor/bootstrap/
+!/vendor/bootstrap/css/
+!/vendor/bootstrap/js/
+!/vendor/jquery/
+!/.gitignore
+!/.nojekyll
+!/CNAME
+!/JMP_public.pdf
+!/LICENSE
+!/README.md
+!/RSInote/RSInote.md
+!/RSInote/index.html
+!/RSInote/layer1.png
+!/RSInote/layer2.png
+!/css/research.css
+!/css/resume.min.css
+!/favicon.png
+!/img/profile.jpg
+!/index.html
+!/js/resume.js
+!/research/context-acquisition-extended-abstract.pdf
+!/vendor/bootstrap/css/bootstrap.min.css
+!/vendor/bootstrap/css/bootstrap.min.css.map
+!/vendor/bootstrap/js/bootstrap.bundle.min.js
+!/vendor/bootstrap/js/bootstrap.bundle.min.js.map
+!/vendor/jquery/jquery.min.js
+
+# Keep local and system files excluded.
 node_modules
 
 # General
