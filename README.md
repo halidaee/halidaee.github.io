@@ -27,7 +27,7 @@ portrait, styles, scripts, and context paper work without one.
 - `css/research.css`: responsive additions to the original template.
 - `js/resume.js`: mobile menu and scroll tracking; section links use native anchors.
 - `css/resume.min.css` and `vendor/`: existing template and active dependencies.
-- `img/profile.jpg`: the original headshot; its circular crop is controlled in CSS.
+- `img/hossein-alidaee.jpg`: the original headshot; its circular crop is controlled in CSS.
 - `RSInote/`: the linked RSI page, its source, and its two illustrations.
 - `JMP_public.pdf` and `research/`: the two explicitly linked public PDFs.
 
