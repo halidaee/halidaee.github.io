@@ -18,8 +18,8 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 Open <http://127.0.0.1:8766/>. No installation or build step is required.
 The page also opens directly from `index.html`. Google Fonts and links to
-external papers need an internet connection; the system font fallbacks,
-portrait, styles, scripts, and context paper work without one.
+external papers need an internet connection. The system font fallbacks,
+portrait, styles, scripts, and locally hosted extended abstract work offline.
 
 ## Editing
 
@@ -29,7 +29,7 @@ portrait, styles, scripts, and context paper work without one.
 - `css/resume.min.css` and `vendor/`: existing template and active dependencies.
 - `img/hossein-alidaee.jpg`: the original headshot; its circular crop is controlled in CSS.
 - `RSInote/`: the linked RSI page, its source, and its two illustrations.
-- `JMP_public.pdf` and `research/`: the two explicitly linked public PDFs.
+- `research/` contains the context-acquisition extended abstract.
 
 The page loads `js/resume.js` directly. No installation or build step is needed.
 GitHub Pages publishes `master` from the repository root; `.nojekyll` keeps
@@ -42,10 +42,10 @@ approved paths: add a new file to that list only when it is intended for
 public distribution. Do not force-add research folders or restore old Git
 history when making future website updates.
 
-Available paper links point to the public context paper, the context-acquisition
-extended abstract, and the two arXiv records. Unreleased projects are listed as
+Available paper links point to the context-acquisition extended abstract
+and the two arXiv records. Unreleased projects are listed as
 work in progress without placeholder download buttons. "LLMs and Survey Design" is a working
-title. Only the two explicitly linked PDFs are hosted in this repository.
+title.
 
 The live site's analytics load only on `halidaee.com` or `www.halidaee.com`.
 Serving this checkout locally does not publish it or change the live website.
@@ -70,6 +70,5 @@ Earlier presentations may use different paper titles. The CODE@MIT program
 lists the hiring-platform paper under its earlier title, "Local Validity
 and Cross-Context Portability."
 
-The context paper's blog link is the author's December 2022 guest post.
 The ARD link is February 2020 coverage by Florence Kondylis and John Loeser.
 Slide-folder names alone are not used to establish a presentation venue or year.
